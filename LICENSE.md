@@ -1,4 +1,4 @@
-# Minecraft Modification Controlled Inheritance License
+# Agreement of Co. 1.0
 
 ## §0. Definitions
 
